@@ -1,4 +1,6 @@
-# project_yara_jamal
+# project team
+- Judy Abdul Hay
+- Yara Jamal
 
 A new Flutter project.
 
